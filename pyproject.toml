@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ggufscope"
+version = "0.1.0"
+description = "Inspect GGUF model files for llama.cpp and Ollama: architecture, quantization, bits per weight, memory needs and damage. Reads files on Hugging Face without downloading them. Zero-dependency Python."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+keywords = ["gguf", "llama-cpp", "ollama", "quantization", "local-llm", "model-inspector", "llm", "huggingface", "cli", "python"]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/PRATKIG/ggufscope"
+
+[project.scripts]
+ggufscope = "ggufscope.cli:main"
+
+[tool.ruff]
+line-length = 125
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
